@@ -22,6 +22,6 @@ jobs:
           
       - name: variables del entorno github
         run: |
-          $GITHUB_REPOSITORY
-          $GITHUB_REF
-          $GITHUB_ACTOR
+          echo GITHUB_REPOSITORY
+          echo GITHUB_REF
+          echo GITHUB_ACTOR
