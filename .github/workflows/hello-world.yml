@@ -1,0 +1,27 @@
+name: informacion y pruebas
+
+on: 
+  push:
+    branches:
+    - main
+
+jobs:
+  info:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: saludar
+        run: |
+          echo "Hola desde GitHub Actions!"
+          
+      - name: info del sistema
+        run: |
+          date
+          whoami
+          pwd
+          
+      - name: variables del entorno github
+        run: |
+          $GITHUB_REPOSITORY
+          $GITHUB_REF
+          $GITHUB_ACTOR
